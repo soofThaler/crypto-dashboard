@@ -1,0 +1,25 @@
+.Menu a { 
+    display: block;
+    padding: 12px 20px;
+    margin-bottom: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 50px; 
+    transition: all 0.3s ease;
+    
+    background: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.Menu a:hover {
+    background: rgba(255, 255, 255, 0.2); 
+    transform: translateX(10px); 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3); 
+}
+
+.Menu a.active {
+    background: white;
+    color: black; 
+    font-weight: bold;
+}
