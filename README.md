@@ -5,7 +5,7 @@ This application allows users to view live crypto prices, historical data, and m
 
 ## 🔗 Links
 
-* **Live Website:** [Click here to view the deployed project (Firebase)](https://crypto-dashboard-final.web.app/ai)
+* **Live Website:** [Click here to view the deployed project (Firebase)](https://crypto-dashboard-final.web.app)
 * **Source Code:** [Click here to view the GitHub Repository](https://github.com/soofThaler/crypto-dashboard)
 
 ---
